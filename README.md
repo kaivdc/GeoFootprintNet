@@ -66,7 +66,8 @@ The three models were evaluated on the same 579 test tiles. Raw-mask IoU scores 
 
 GeoFootprintNet led the small FCN by a clear margin and U-Net by a small margin on the absolute scores. Figure 1 shows all six measures. Table 2 reports paired differences and confidence intervals.  
   
-![*Figure 5.2.1. Mean-tile and pooled mask/footprint IoU and pooled footprint F1 for GeoFootprintNet, U-Net, and FCN.*][CIS481_Final_Project_Artifacts/figures/final_full_vegas_three_model_test_metrics.png]  
+![*Figure 5.2.1. Mean-tile and pooled mask/footprint IoU and pooled footprint F1 for GeoFootprintNet, U-Net, and FCN.*](CIS481_Final_Project_Artifacts/figures/final_full_vegas_three_model_test_metrics.png)
+
 Table 2 gives GeoFootprintNet minus each baseline in percentage points. The intervals are paired tile-bootstrap 95% confidence intervals.
 
 *Figure 5.2.2. GeoFootprintNet’s differences from each baseline, in percentage points.*
@@ -80,7 +81,8 @@ Table 2 gives GeoFootprintNet minus each baseline in percentage points. The inte
 
 Against FCN, all four confidence intervals are above zero. Against U-Net, intervals for pooled footprint IoU and both F1 measures are above zero, but the raw-mask interval includes zero. Holm-corrected paired tile-swap tests found the three footprint differences significant (adjusted p \< 0.001); raw-mask IoU was not significant (adjusted p \= 0.187). This shows that we are able to healthily reject our null hypothesis and accept our hypothesis.
   
-![*Figure 5.2.3. Example output tile across decoders.*][CIS481_Final_Project_Artifacts/figures/decoder_eval_final_full_vegas_v3_geobuilding_mask_overlays.png]  
+![*Figure 5.2.3. Example output tile across decoders.*](CIS481_Final_Project_Artifacts/figures/decoder_eval_final_full_vegas_v3_geobuilding_mask_overlays.png)
+
 Visible above in Figure 5.2.3, you can see an example output for our decoder options. In the first image, the red is the center offset vote decoder, in the second, the blue is the area filter decoder. Finally, in the third image, the orange is the shape and confidence filter.
 
 ## 6\. Discussion and Conclusion
