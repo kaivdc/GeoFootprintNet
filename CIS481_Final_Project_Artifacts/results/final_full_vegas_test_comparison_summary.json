@@ -1,0 +1,58 @@
+{
+  "architecture_revision": "GeoFootprintNet with a 1/8-scale context stage",
+  "test_tiles": 579,
+  "selected_thresholds": {
+    "mask": 0.4,
+    "center": 0.65,
+    "peak_radius": 15,
+    "max_vote_error_pixels": 36.0,
+    "min_center_vote_support": 3
+  },
+  "mask_metrics": {
+    "geobuilding_macro_iou": 0.7791060270875286,
+    "unet_macro_iou": 0.7743834341718999,
+    "geobuilding_pooled_iou": 0.8140361944919589,
+    "unet_pooled_iou": 0.8044478376390206,
+    "paired_test": {
+      "mean_geo_minus_unet": 0.004722592915628707,
+      "median_geo_minus_unet": 0.002712729616377252,
+      "paired_bootstrap_95_percent_ci": [
+        -0.002122395102157914,
+        0.011490288305816162
+      ],
+      "wilcoxon_signed_rank_p_value": 6.091198555672541e-08,
+      "tiles": 579
+    }
+  },
+  "instance_metrics_at_iou_0_5": {
+    "geobuilding_macro_f1": 0.6715275228121101,
+    "unet_connected_component_macro_f1": 0.5949448881438655,
+    "geobuilding_pooled_counts": {
+      "tp": 12479,
+      "fp": 3563,
+      "fn": 4042,
+      "precision": 0.7778955242488468,
+      "recall": 0.7553416863385993,
+      "f1": 0.766452722415011
+    },
+    "unet_connected_component_pooled_counts": {
+      "tp": 12964,
+      "fp": 12800,
+      "fn": 3557,
+      "precision": 0.5031827356000621,
+      "recall": 0.7846982628170207,
+      "f1": 0.6131725198060778
+    },
+    "paired_test": {
+      "mean_geo_minus_unet": 0.0765826346682446,
+      "median_geo_minus_unet": 0.07142857142857151,
+      "paired_bootstrap_95_percent_ci": [
+        0.0617755185943737,
+        0.09181881076468608
+      ],
+      "wilcoxon_signed_rank_p_value": 4.8456803042718925e-34,
+      "tiles": 579
+    }
+  },
+  "interpretation_note": "U-Net instance scores use connected components and may merge touching buildings. Tiles are a random split from one AOI and may be spatially correlated. One training seed is used, so inference is across tiles rather than training runs. This split has already been inspected for an earlier model revision, so follow-up test scores are exploratory; use a fresh spatial holdout or another AOI for confirmatory claims."
+}

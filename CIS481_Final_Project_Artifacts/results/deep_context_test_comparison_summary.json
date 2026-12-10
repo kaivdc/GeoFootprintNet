@@ -1,0 +1,56 @@
+{
+  "architecture_revision": "GeoFootprintNet with a 1/8-scale context stage",
+  "test_tiles": 579,
+  "selected_thresholds": {
+    "mask": 0.4,
+    "center": 0.55,
+    "peak_radius": 9
+  },
+  "mask_metrics": {
+    "geobuilding_macro_iou": 0.7788892561457282,
+    "unet_macro_iou": 0.7702938949497801,
+    "geobuilding_pooled_iou": 0.8112923514217987,
+    "unet_pooled_iou": 0.8084881204539569,
+    "paired_test": {
+      "mean_geo_minus_unet": 0.008595361195948092,
+      "median_geo_minus_unet": 0.0,
+      "paired_bootstrap_95_percent_ci": [
+        0.0009368785575506967,
+        0.016820338374119975
+      ],
+      "wilcoxon_signed_rank_p_value": 0.4112693450321976,
+      "tiles": 579
+    }
+  },
+  "instance_metrics_at_iou_0_5": {
+    "geobuilding_macro_f1": 0.6831787508260293,
+    "unet_connected_component_macro_f1": 0.6269698145005952,
+    "geobuilding_pooled_counts": {
+      "tp": 13513,
+      "fp": 5286,
+      "fn": 3008,
+      "precision": 0.7188148305760945,
+      "recall": 0.8179286968101205,
+      "f1": 0.7651755379388447
+    },
+    "unet_connected_component_pooled_counts": {
+      "tp": 13417,
+      "fp": 9701,
+      "fn": 3104,
+      "precision": 0.580370274245177,
+      "recall": 0.812117910538103,
+      "f1": 0.6769595600292642
+    },
+    "paired_test": {
+      "mean_geo_minus_unet": 0.056208936325434083,
+      "median_geo_minus_unet": 0.04644964782029304,
+      "paired_bootstrap_95_percent_ci": [
+        0.042607380283291765,
+        0.06926114155617911
+      ],
+      "wilcoxon_signed_rank_p_value": 3.159194475623722e-25,
+      "tiles": 579
+    }
+  },
+  "interpretation_note": "U-Net instance scores use connected components and may merge touching buildings. Tiles are a random split from one AOI and may be spatially correlated. One training seed is used, so inference is across tiles rather than training runs."
+}

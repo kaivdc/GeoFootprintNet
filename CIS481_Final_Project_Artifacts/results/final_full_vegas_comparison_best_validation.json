@@ -1,0 +1,10 @@
+{
+  "GeoFootprintNet": {
+    "best_iou": 0.7952343653180549,
+    "best_epoch": 27
+  },
+  "U-Net": {
+    "best_iou": 0.7824525221608055,
+    "best_epoch": 29
+  }
+}

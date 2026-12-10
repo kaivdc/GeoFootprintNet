@@ -1,0 +1,108 @@
+{
+  "mask_threshold_scores": [
+    {
+      "threshold": 0.4,
+      "geobuilding_mean_iou": 0.7809607076196624,
+      "unet_mean_iou": 0.7786049929972062,
+      "average_model_iou": 0.7797828503084343
+    },
+    {
+      "threshold": 0.5,
+      "geobuilding_mean_iou": 0.7802035854864263,
+      "unet_mean_iou": 0.7786145946390661,
+      "average_model_iou": 0.7794090900627462
+    },
+    {
+      "threshold": 0.6,
+      "geobuilding_mean_iou": 0.7776877817186217,
+      "unet_mean_iou": 0.7750722964029911,
+      "average_model_iou": 0.7763800390608064
+    }
+  ],
+  "selected_mask_threshold": 0.4,
+  "instance_setting_scores": [
+    {
+      "center_threshold": 0.25,
+      "peak_radius": 4,
+      "mean_validation_instance_f1": 0.5510933195718628
+    },
+    {
+      "center_threshold": 0.25,
+      "peak_radius": 5,
+      "mean_validation_instance_f1": 0.5646341915785874
+    },
+    {
+      "center_threshold": 0.25,
+      "peak_radius": 7,
+      "mean_validation_instance_f1": 0.5834892270534907
+    },
+    {
+      "center_threshold": 0.25,
+      "peak_radius": 9,
+      "mean_validation_instance_f1": 0.5943295001484559
+    },
+    {
+      "center_threshold": 0.35,
+      "peak_radius": 4,
+      "mean_validation_instance_f1": 0.5758502623748966
+    },
+    {
+      "center_threshold": 0.35,
+      "peak_radius": 5,
+      "mean_validation_instance_f1": 0.5876750410098914
+    },
+    {
+      "center_threshold": 0.35,
+      "peak_radius": 7,
+      "mean_validation_instance_f1": 0.6041374624214834
+    },
+    {
+      "center_threshold": 0.35,
+      "peak_radius": 9,
+      "mean_validation_instance_f1": 0.61349053819516
+    },
+    {
+      "center_threshold": 0.45,
+      "peak_radius": 4,
+      "mean_validation_instance_f1": 0.6035259267553279
+    },
+    {
+      "center_threshold": 0.45,
+      "peak_radius": 5,
+      "mean_validation_instance_f1": 0.6138205760131717
+    },
+    {
+      "center_threshold": 0.45,
+      "peak_radius": 7,
+      "mean_validation_instance_f1": 0.6263187282525451
+    },
+    {
+      "center_threshold": 0.45,
+      "peak_radius": 9,
+      "mean_validation_instance_f1": 0.6345845936538854
+    },
+    {
+      "center_threshold": 0.55,
+      "peak_radius": 4,
+      "mean_validation_instance_f1": 0.6375171307983911
+    },
+    {
+      "center_threshold": 0.55,
+      "peak_radius": 5,
+      "mean_validation_instance_f1": 0.6456670908421734
+    },
+    {
+      "center_threshold": 0.55,
+      "peak_radius": 7,
+      "mean_validation_instance_f1": 0.6552624025814818
+    },
+    {
+      "center_threshold": 0.55,
+      "peak_radius": 9,
+      "mean_validation_instance_f1": 0.6611451473701031
+    }
+  ],
+  "selected_center_threshold": 0.55,
+  "selected_peak_radius": 9,
+  "tiles_used": 577
+}

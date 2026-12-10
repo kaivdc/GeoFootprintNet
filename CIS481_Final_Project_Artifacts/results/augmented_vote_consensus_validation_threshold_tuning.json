@@ -1,0 +1,192 @@
+{
+  "mask_threshold_scores": [
+    {
+      "threshold": 0.4,
+      "geobuilding_mean_iou": 0.7761208217261627,
+      "unet_mean_iou": 0.7654029247140781,
+      "average_model_iou": 0.7707618732201205
+    },
+    {
+      "threshold": 0.5,
+      "geobuilding_mean_iou": 0.7749949614765177,
+      "unet_mean_iou": 0.7657176143776688,
+      "average_model_iou": 0.7703562879270933
+    },
+    {
+      "threshold": 0.6,
+      "geobuilding_mean_iou": 0.7717461866132249,
+      "unet_mean_iou": 0.763777690857572,
+      "average_model_iou": 0.7677619387353984
+    }
+  ],
+  "selected_mask_threshold": 0.4,
+  "instance_setting_scores": [
+    {
+      "center_threshold": 0.35,
+      "peak_radius": 7,
+      "max_vote_error_pixels": 12.0,
+      "mean_validation_instance_f1": 0.18145325305968815
+    },
+    {
+      "center_threshold": 0.35,
+      "peak_radius": 7,
+      "max_vote_error_pixels": 24.0,
+      "mean_validation_instance_f1": 0.5439611177375979
+    },
+    {
+      "center_threshold": 0.35,
+      "peak_radius": 7,
+      "max_vote_error_pixels": 36.0,
+      "mean_validation_instance_f1": 0.5697020556741942
+    },
+    {
+      "center_threshold": 0.35,
+      "peak_radius": 9,
+      "max_vote_error_pixels": 12.0,
+      "mean_validation_instance_f1": 0.1823501180749815
+    },
+    {
+      "center_threshold": 0.35,
+      "peak_radius": 9,
+      "max_vote_error_pixels": 24.0,
+      "mean_validation_instance_f1": 0.5494091785533761
+    },
+    {
+      "center_threshold": 0.35,
+      "peak_radius": 9,
+      "max_vote_error_pixels": 36.0,
+      "mean_validation_instance_f1": 0.5768414695866252
+    },
+    {
+      "center_threshold": 0.35,
+      "peak_radius": 11,
+      "max_vote_error_pixels": 12.0,
+      "mean_validation_instance_f1": 0.1831909820596854
+    },
+    {
+      "center_threshold": 0.35,
+      "peak_radius": 11,
+      "max_vote_error_pixels": 24.0,
+      "mean_validation_instance_f1": 0.554559743396795
+    },
+    {
+      "center_threshold": 0.35,
+      "peak_radius": 11,
+      "max_vote_error_pixels": 36.0,
+      "mean_validation_instance_f1": 0.5829791363259168
+    },
+    {
+      "center_threshold": 0.5,
+      "peak_radius": 7,
+      "max_vote_error_pixels": 12.0,
+      "mean_validation_instance_f1": 0.18848244613989393
+    },
+    {
+      "center_threshold": 0.5,
+      "peak_radius": 7,
+      "max_vote_error_pixels": 24.0,
+      "mean_validation_instance_f1": 0.5781427319090705
+    },
+    {
+      "center_threshold": 0.5,
+      "peak_radius": 7,
+      "max_vote_error_pixels": 36.0,
+      "mean_validation_instance_f1": 0.6091960172479677
+    },
+    {
+      "center_threshold": 0.5,
+      "peak_radius": 9,
+      "max_vote_error_pixels": 12.0,
+      "mean_validation_instance_f1": 0.18904081119752697
+    },
+    {
+      "center_threshold": 0.5,
+      "peak_radius": 9,
+      "max_vote_error_pixels": 24.0,
+      "mean_validation_instance_f1": 0.5815787144671857
+    },
+    {
+      "center_threshold": 0.5,
+      "peak_radius": 9,
+      "max_vote_error_pixels": 36.0,
+      "mean_validation_instance_f1": 0.6129622738669147
+    },
+    {
+      "center_threshold": 0.5,
+      "peak_radius": 11,
+      "max_vote_error_pixels": 12.0,
+      "mean_validation_instance_f1": 0.1893782698570632
+    },
+    {
+      "center_threshold": 0.5,
+      "peak_radius": 11,
+      "max_vote_error_pixels": 24.0,
+      "mean_validation_instance_f1": 0.5842958761274185
+    },
+    {
+      "center_threshold": 0.5,
+      "peak_radius": 11,
+      "max_vote_error_pixels": 36.0,
+      "mean_validation_instance_f1": 0.6155187213545701
+    },
+    {
+      "center_threshold": 0.65,
+      "peak_radius": 7,
+      "max_vote_error_pixels": 12.0,
+      "mean_validation_instance_f1": 0.19413217876366967
+    },
+    {
+      "center_threshold": 0.65,
+      "peak_radius": 7,
+      "max_vote_error_pixels": 24.0,
+      "mean_validation_instance_f1": 0.5981021101431655
+    },
+    {
+      "center_threshold": 0.65,
+      "peak_radius": 7,
+      "max_vote_error_pixels": 36.0,
+      "mean_validation_instance_f1": 0.6164170134840254
+    },
+    {
+      "center_threshold": 0.65,
+      "peak_radius": 9,
+      "max_vote_error_pixels": 12.0,
+      "mean_validation_instance_f1": 0.19475821842347865
+    },
+    {
+      "center_threshold": 0.65,
+      "peak_radius": 9,
+      "max_vote_error_pixels": 24.0,
+      "mean_validation_instance_f1": 0.5995420040078118
+    },
+    {
+      "center_threshold": 0.65,
+      "peak_radius": 9,
+      "max_vote_error_pixels": 36.0,
+      "mean_validation_instance_f1": 0.6178472362774221
+    },
+    {
+      "center_threshold": 0.65,
+      "peak_radius": 11,
+      "max_vote_error_pixels": 12.0,
+      "mean_validation_instance_f1": 0.19466348076668485
+    },
+    {
+      "center_threshold": 0.65,
+      "peak_radius": 11,
+      "max_vote_error_pixels": 24.0,
+      "mean_validation_instance_f1": 0.6003678083757195
+    },
+    {
+      "center_threshold": 0.65,
+      "peak_radius": 11,
+      "max_vote_error_pixels": 36.0,
+      "mean_validation_instance_f1": 0.6186469678500088
+    }
+  ],
+  "selected_center_threshold": 0.65,
+  "selected_peak_radius": 11,
+  "selected_max_vote_error_pixels": 36.0,
+  "min_center_vote_support": 3,
+  "tiles_used": 577
+}
